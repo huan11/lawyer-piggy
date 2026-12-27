@@ -3,7 +3,7 @@
 [简体中文](README.md) | English
 
 <p align="center">
-  <img src="assets/cover.jpg" alt="Lawyer Piggy, working with you 24/7" width="540" />
+  <img src="assets/cover.jpg" alt="Lawyer Piggy, working with you 24/7" width="720" />
 </p>
 
 A warm little piggy, working with you 24/7.
