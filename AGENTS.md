@@ -7,3 +7,4 @@ A warm little piggy working with lawyers 24/7 — understand lawyers, grow with 
 
 ## Standards
 - **Bilingual-First**: All docs, UI copy, and user-facing artifacts must support English / Chinese switching.
+- **Real Legal Demand Only**: Every new feature must originate from a real legal need — no speculative or invented features.
