@@ -2,6 +2,10 @@
 
 简体中文 | [English](README.en.md)
 
+<p align="center">
+  <img src="assets/cover.jpg" alt="小猪律师，7*24 和你一起工作" width="720" />
+</p>
+
 一个有温度的小猪，7*24 和你一起工作
 
 ## 项目目标
