@@ -13,7 +13,7 @@
 理解律师，和律师一起成长，努力打造世界最好的律师记忆。
 
 <p align="center">
-  <img src="assets/vision.jpg" alt="清晨碰杯：世界最好的律师记忆" width="720" />
+  <img src="assets/dawn.jpg" alt="清晨碰杯：世界最好的律师记忆" width="720" />
 </p>
 
 ## 对手

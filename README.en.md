@@ -13,7 +13,7 @@ A warm little piggy, working with you 24/7.
 Understand lawyers, grow with lawyers, and strive to build the world's best memory for lawyers.
 
 <p align="center">
-  <img src="assets/vision.jpg" alt="Morning toast: the world's best memory for lawyers" width="720" />
+  <img src="assets/dawn.jpg" alt="Morning toast: the world's best memory for lawyers" width="720" />
 </p>
 
 ## Competitors
