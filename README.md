@@ -1,11 +1,13 @@
-# 小猪律师（Lawyer Piggy）
+# Lawyer Piggy (小猪律师)
 
-一个有温度的小猪，7*24 和你一起工作
+[English](README.md) | [简体中文](README.zh-CN.md)
 
-## 项目目标
+A warm little piggy, working with you 24/7.
 
-理解律师，和律师一起成长，努力打造世界最好的律师记忆。
+## Mission
 
-## 对手
+Understand lawyers, grow with lawyers, and strive to build the world's best memory for lawyers.
 
-没有对手，这是一个有故事的仓库。
+## Competitors
+
+No competitors — this is a repository with a story.
